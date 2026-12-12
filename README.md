@@ -91,3 +91,13 @@ Johns Joseph
 ## Version
 
 V3.2 - Premium Buildathon Edition
+
+## Live Application
+
+Experience GrowthOS AI directly without installing any software.
+
+**[Launch GrowthOS AI](https://growthos-ai-pchz.onrender.com/)**
+
+Note: The application is hosted on Render's free tier.
+The initial loading may take a little longer due to cold starts.
+Use the built-in fictional demo dataset to explore the features.
